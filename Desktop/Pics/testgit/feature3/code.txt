@@ -1,3 +1,0 @@
-line added in code.txt
-line added into feature 2
-line added for feature 3
